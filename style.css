@@ -59,4 +59,141 @@ height: 300px;
 .icon {
     display: flex;
     justify-content: space-around;
+    gap: 80px;
+    
 }
+
+.icon a
+ {
+    color: black;
+    text-decoration: none;
+
+}
+.content{
+    padding: 50px;
+}
+.butt1{
+    background-color: bisque;
+    color: rgb(16, 16, 17);
+    border-radius: 20px;
+    height: 40px;
+    width: 250px;
+}
+.RS{
+    display: flex;
+    padding: 50px;
+    gap: 30px;
+
+}
+.pa{
+    width: 300px;
+}
+.imm{
+    width: 800px;
+    height: 400px;
+}
+.butt22{
+    width: 90%;
+    height: 200px;
+    background-color: bisque;
+}
+
+.str{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.logoo p{
+    float: left;
+    
+}
+.image4{
+    border-radius: 20px;
+    width: 40px;
+    height: 40px;
+    float: left;
+}
+.paragraaphe{
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    
+
+}
+.butt22{
+    background-color: antiquewhite;
+    margin-left: 60px;
+    border-radius: 20px;
+    border: solid;
+  
+}
+.infos{
+    display: flex;
+    justify-content: space-between;
+}
+.logoo img{
+    padding-left: 30px;
+
+}
+
+.star{
+        padding-right: 30px;
+}
+.img2{
+    width: 400px;
+    height: 300px;
+    
+}
+.green{
+    padding: 0px;
+}
+
+.butt23{
+    display: flex;
+    padding: 60px;
+}
+.butt2{
+    background-color: rgb(38, 207, 150);
+    color: rgb(9, 9, 10);
+    border-radius: 20px;
+    height: 50px;
+    width: 25em;
+}
+.Google{
+    font-size: larger;
+}
+.with{
+    font-size: smaller;
+    color: gray;
+}
+.nn{
+    display: flex;
+    padding: 10px;
+}
+.with p{
+    height:10px;
+    
+}
+.grenn1{
+    background-color: rgb(95, 149, 104);
+    margin-left:60px ;
+    margin-right: 50px;
+    border-radius: 20px;
+    border: solid;
+}
+
+.sn{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;  
+}
+.sv {
+    width: 20%;
+}
+.paraggraphe{
+    display: flex;
+    justify-content: end;
+    padding : 30px;
+}
+
+
