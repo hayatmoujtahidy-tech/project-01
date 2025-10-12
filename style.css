@@ -53,6 +53,7 @@ h4{
     color: rgb(117, 134, 134);
 }
 .immage{
+    
 width: 600px;
 height: 300px;
 }
@@ -89,8 +90,13 @@ height: 300px;
     width: 300px;
 }
 .imm{
-    width: 800px;
-    height: 400px;
+    /* width: 800px;
+    height: 400px; */
+    /* position: absolute; */
+    position: absolute;
+    right: 100px;
+    width: 400px;
+    height: 200px;
 }
 .butt22{
     width: 90%;
@@ -130,6 +136,10 @@ height: 300px;
 .infos{
     display: flex;
     justify-content: space-between;
+    
+}
+.sh{
+    color: black;
 }
 .logoo img{
     padding-left: 30px;
@@ -140,9 +150,13 @@ height: 300px;
         padding-right: 30px;
 }
 .img2{
+    padding: 100px; 
+    position: absolute;
+    left: 60px;
     width: 400px;
-    height: 300px;
+    height: 200px;
     
+
 }
 .green{
     padding: 0px;
@@ -195,5 +209,71 @@ height: 300px;
     justify-content: end;
     padding : 30px;
 }
+.butt0{
+    background-color: rgb(63, 119, 215);
+    margin-left: 60px;
+    border-radius: 20px;
+    border: solid;
 
+}
+.bleu{
+    padding: 40px;
+}
+.pa{
+    color: rgb(122, 122, 105);
+}
+.titree{
+    font-size: xx-large;
+}
+.bb{
+    background-color: rgb(57, 81, 216);
+    border-radius: 30px;
+}
 
+.logoo{
+    color: aliceblue;
+}
+.star1{
+    color: aliceblue;
+}
+.paragraaphe1{
+    color: aliceblue;
+    padding: 20px;
+}
+.imm1{
+    position: absolute;
+    right: 90px;
+    width: 400px;
+    height: 200px;
+}
+.border{
+    padding: 10px;
+    background-color: rgb(245, 248, 247);
+    border: solid;
+    color: rgb(10, 10, 11);
+    border-radius: 30px;
+    height: 220px;
+    width: 80%;
+}
+
+.border{
+    display: flex;
+    margin-top: 60px;
+    margin-left: 60px;
+    height: 200px;
+
+}
+.num{
+    display: flex;
+    justify-content: center;
+}
+.sell{
+    padding-left: 50px;
+    
+}
+.chiffre {
+    font-size: 50px;
+}
+.ch1{
+    padding-left: 70px;
+}
