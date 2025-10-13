@@ -397,3 +397,23 @@ height: 300px;
     color: white;
     
  }
+img{
+    width: 80px;
+    height: 30px;
+}
+.fflex{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    color: white;
+    padding: 20px;
+
+}
+.GLOBAL{
+    display: flex;
+}
+.ptitre{
+    display: flex;
+    gap: 30px;
+    
+}
